@@ -1,0 +1,79 @@
+{
+  "train_shape": [
+    48000,
+    19
+  ],
+  "val_shape": [
+    12000,
+    17
+  ],
+  "train_nulls": {
+    "load_id": 0,
+    "pickup": 0,
+    "delivery": 0,
+    "pickup_lat": 0,
+    "pickup_lon": 0,
+    "delivery_lat": 0,
+    "delivery_lon": 0,
+    "distance": 0,
+    "equipment": 0,
+    "weight": 300,
+    "date": 0,
+    "market_index": 374,
+    "quote_signal": 0,
+    "posted_rate": 0,
+    "date_dt": 0,
+    "ym": 0,
+    "rpm": 0,
+    "hav_miles": 0,
+    "circuity": 0
+  },
+  "val_nulls": {
+    "load_id": 0,
+    "pickup": 0,
+    "delivery": 0,
+    "pickup_lat": 0,
+    "pickup_lon": 0,
+    "delivery_lat": 0,
+    "delivery_lon": 0,
+    "distance": 0,
+    "equipment": 0,
+    "weight": 165,
+    "date": 0,
+    "market_index": 249,
+    "quote_signal": 0,
+    "date_dt": 0,
+    "ym": 0,
+    "hav_miles": 0,
+    "circuity": 0
+  },
+  "train_neg_weight_count": 292,
+  "val_neg_weight_count": 145,
+  "train_rpm_outliers_count": 674,
+  "val_only_cities": [
+    "Allentown",
+    "Charlotte",
+    "Chicago",
+    "Jackson",
+    "Knoxville",
+    "Laredo",
+    "Norfolk",
+    "San Diego"
+  ],
+  "monthly_qs_corr_rpm": {
+    "2025-01": 0.9962,
+    "2025-02": 0.9898,
+    "2025-03": 0.9967,
+    "2025-04": -0.9932,
+    "2025-05": -0.9938,
+    "2025-06": 0.997,
+    "2025-07": -0.9937,
+    "2025-08": -0.0204,
+    "2025-09": 0.9887,
+    "2025-10": -0.9863
+  },
+  "monthly_qs_corr_dist_val": {
+    "2025-11": 0.0174,
+    "2025-12": 0.0055
+  }
+}
